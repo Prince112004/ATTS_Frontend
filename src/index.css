@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --primary-bg: #ffffff;
+  --primary-text: #18181b;
+  /* other variables */
+}
+
+.dark {
+  --primary-bg: #18181b;
+  --primary-text: #f3f4f6;
+  /* dark equivalents */
+}
