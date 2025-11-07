@@ -20,6 +20,12 @@ module.exports = {
         'primary-bg-dark': '#18181b',
         'primary-text-light': '#18181b',
         'primary-text-dark': '#f3f4f6',
+        'dark-green-bg':'#2C3333',
+        'dark-blue':'#1D2D50',
+        'light-blue':'#2C74B3',
+        'light-purple':'#576CBC',
+        'green-button':'#347433',
+        'blue-button':'#001BB7'
       },
     },
   },

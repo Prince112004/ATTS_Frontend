@@ -1,8 +1,38 @@
 @import "tailwindcss";
 
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    -webkit-print-color-adjust: exact !important; /* WebKit browsers */
+    print-color-adjust: exact !important;         /* Standard */
+  }
+
+  .printable-area {
+    transform: scale(1) !important;
+    width: 100% !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .grid > * {
+    page-break-inside: avoid;
+  }
+}
+
+
 :root {
   --primary-bg: #ffffff;
   --primary-text: #18181b;
+  --dark-green:#2C3333;
+  --dark-blue:#1D2D50;
+  --light-blue:#2C74B3;
+  --green-button:#347433;
+  --blue-button:#000000;
+  --light-gray:#e4e4e4;
   /* other variables */
 }
 
@@ -11,3 +41,42 @@
   --primary-text: #f3f4f6;
   /* dark equivalents */
 }
+
+/* Hide scrollbar for all browsers */
+.hide-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+
+/* Stylish scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05); /* subtle track */
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  border: 2px solid rgba(0, 0, 0, 0); /* padding around thumb */
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.3) rgba(255, 255, 255, 0.05);
+}
+

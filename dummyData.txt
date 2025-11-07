@@ -1,0 +1,72 @@
+
+Subject detail:
+
+Digital Electronics,EC101,4,Theory,ECE,B.Tech 1
+Signals and Systems,EC102,3,Theory,ECE,B.Tech 2
+Analog Communication,EC201,3,Practical,ECE,B.Tech 3
+VLSI Design,EC301,4,Theory,ECE,B.Tech 4
+Advanced Embedded Systems,EC501,4,Theory,ECE,M.Tech 1
+RF and Microwave Engineering,EC601,3,Practical,ECE,M.Tech 2
+Power Systems,EE101,4,Theory,EEE,B.Tech 1
+Electrical Machines,EE201,3,Practical,EEE,B.Tech 2
+Control Systems,EE301,4,Theory,EEE,B.Tech 3
+Power Electronics,EE401,3,Practical,EEE,B.Tech 4
+Smart Grid Technology,EE501,4,Theory,EEE,M.Tech 1
+Renewable Energy Systems,EE601,3,Theory,EEE,M.Tech 2
+Data Structures,CS101,4,Theory,CSE,B.Tech 1
+Operating Systems,CS201,3,Practical,CSE,B.Tech 2
+Computer Networks,CS301,4,Theory,CSE,B.Tech 3
+Artificial Intelligence,CS401,4,Theory,CSE,B.Tech 4
+Advanced Machine Learning,CS501,4,Theory,CSE,M.Tech 1
+Deep Learning Applications,CS601,3,Practical,CSE,M.Tech 2
+Structural Analysis,CE101,4,Theory,CIVIL,B.Tech 1
+Construction Planning,CE301,3,Practical,CIVIL,B.Tech 3
+
+
+teachers data:
+Dr. Asha Mehta,TCH001,Computer Science,CS101
+Prof. Rajiv Menon,TCH002,Computer Science,CS102
+Dr. Priya Nair,TCH003,Electronics,EC201
+Mr. Rohit Sharma,TCH004,Mechanical,ME301
+Ms. Neha Gupta,TCH005,Electrical,EE101
+Dr. Arvind Rao,TCH006,Information Technology,IT205
+Prof. Sneha Iyer,TCH007,Civil,CE101
+Dr. Vikram Desai,TCH008,Mechanical,ME302
+Ms. Kavita Reddy,TCH009,Computer Science,CS201
+Mr. Harish Patil,TCH010,Electronics,EC202
+Dr. Pooja Sinha,TCH011,Electrical,EE201
+Prof. Suresh Pillai,TCH012,Civil,CE205
+Dr. Meenakshi Das,TCH013,Information Technology,IT202
+Mr. Rakesh Joshi,TCH014,Computer Science,CS301
+Dr. Anjali Kumar,TCH015,Mechanical,ME305
+Prof. Naveen Rao,TCH016,Electronics,EC303
+Ms. Shweta Verma,TCH017,Electrical,EE205
+Dr. Ajay Bhat,TCH018,Civil,CE210
+Prof. Leena Dey,TCH019,Information Technology,IT210
+Mr. Manish Yadav,TCH020,Computer Science,CS401
+
+
+
+
+ const [tables, setTables] = useState([
+    { tableName: "student_records", creationDate: "2022-03-15", degree: "B.Tech", url: "https://example.com/tables/student_records" },
+    { tableName: "faculty_data", creationDate: "2021-11-08", degree: "M.Tech", url: "https://example.com/tables/faculty_data" },
+    { tableName: "course_catalog", creationDate: "2023-01-22", degree: "B.E", url: "https://example.com/tables/course_catalog" },
+    { tableName: "exam_results", creationDate: "2022-09-30", degree: "B.Sc", url: "https://example.com/tables/exam_results" },
+    { tableName: "attendance_sheet", creationDate: "2024-02-10", degree: "M.Sc", url: "https://example.com/tables/attendance_sheet" },
+    { tableName: "department_info", creationDate: "2021-07-19", degree: "B.Tech", url: "https://example.com/tables/department_info" },
+    { tableName: "lab_schedule", creationDate: "2023-05-05", degree: "B.E", url: "https://example.com/tables/lab_schedule" },
+    { tableName: "library_records", creationDate: "2020-12-12", degree: "PhD", url: "https://example.com/tables/library_records" },
+    { tableName: "placement_data", creationDate: "2024-06-17", degree: "B.Tech", url: "https://example.com/tables/placement_data" },
+    { tableName: "alumni_network", creationDate: "2019-10-25", degree: "M.Tech", url: "https://example.com/tables/alumni_network" },
+    { tableName: "project_submissions", creationDate: "2023-08-11", degree: "BCA", url: "https://example.com/tables/project_submissions" },
+    { tableName: "fee_structure", creationDate: "2022-01-09", degree: "MBA", url: "https://example.com/tables/fee_structure" },
+    { tableName: "scholarship_details", creationDate: "2024-04-28", degree: "M.Tech", url: "https://example.com/tables/scholarship_details" },
+    { tableName: "hostel_allotments", creationDate: "2021-03-13", degree: "B.Sc", url: "https://example.com/tables/hostel_allotments" },
+    { tableName: "sports_participation", creationDate: "2023-07-01", degree: "B.E", url: "https://example.com/tables/sports_participation" },
+    { tableName: "cultural_events", creationDate: "2022-11-18", degree: "M.Sc", url: "https://example.com/tables/cultural_events" },
+    { tableName: "internship_records", creationDate: "2024-09-04", degree: "B.Tech", url: "https://example.com/tables/internship_records" },
+    { tableName: "research_papers", creationDate: "2020-08-27", degree: "PhD", url: "https://example.com/tables/research_papers" },
+    { tableName: "exam_schedule", creationDate: "2023-10-12", degree: "B.Tech", url: "https://example.com/tables/exam_schedule" },
+    { tableName: "grading_policy", creationDate: "2022-05-14", degree: "MBA", url: "https://example.com/tables/grading_policy" },
+  ]);

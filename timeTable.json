@@ -1,0 +1,155 @@
+{
+  "Monday": {
+    "1st_Year_Sec_A": {
+      "09:00-10:00": "ME101 (MPB-MCE) [Lecture]",
+      "10:00-11:00": "MA100 (GSK-APS) [Lecture]",
+      "11:00-12:00": "PH100 (SRP-APS) [Lecture]",
+      "12:00-13:00": "MA100 (GSK-APS) [Lecture]",
+      "14:00-17:00": "PH101 (SRP-APS) [Practical]"
+    },
+    "1st_Year_Sec_B": {
+      "09:00-10:00": "ME101 (CV-MCE) [Lecture]",
+      "10:00-11:00": "MA100 (RR-APS) [Lecture]",
+      "11:00-12:00": "EE100 (SRR-EEE) [Lecture]",
+      "12:00-13:00": "MA100 (RR-APS) [Lecture]",
+      "14:00-17:00": "PH101 (KUK-APS) [Practical]"
+    },
+    "1st_Year_Sec_C": {
+      "09:00-10:00": "HU150 (UKT-HSS) [Lecture]",
+      "10:00-11:00": "PE150 (SKG-HSS) [Lecture]",
+      "11:00-12:00": "HU150 (UKT-HSS) [Lecture]",
+      "12:00-13:00": "MA100 (LS-APS) [Lecture]",
+      "14:00-17:00": "HU150 (UKT-HSS) [Practical]"
+    },
+    "1st_Year_Sec_D": {
+      "09:00-10:00": "HU150 (SGM-HSS) [Lecture]",
+      "10:00-11:00": "MA100 (RKJ-APS) [Lecture]",
+      "11:00-12:00": "HU150 (SGM-HSS) [Lecture]",
+      "12:00-13:00": "PE150 (SKG-HSS) [Lecture]",
+      "14:00-17:00": "HU150 (SGM-HSS) [Practical]"
+    },
+    "CSE_3rd_Sem": {
+      "09:00-10:00": "CS200 (VNK-CSE) [Lecture]",
+      "10:00-11:00": "CS202 (SRD-CSE) [Lecture]",
+      "11:00-12:00": "CS200 (VNK-CSE) [Lecture]",
+      "12:00-13:00": "CS202 (SRD-CSE) [Lecture]",
+      "14:00-17:00": "CS204 (MJP-CSE) [Practical]"
+    },
+    "CSE_5th_Sem": {
+      "09:00-10:00": "CS301 (AD-CSE) [Lecture]",
+      "10:00-11:00": "CS302 (DRE-CSE) [Lecture]",
+      "11:00-12:00": "CS301 (AD-CSE) [Lecture]",
+      "12:00-13:00": "CS302 (DRE-CSE) [Lecture]",
+      "14:00-17:00": "CS304 (SRD-CSE) [Practical]"
+    },
+    "CSE_7th_Sem": {
+      "09:00-10:00": "CS400 (CNM-CSE) [Lecture]",
+      "10:00-11:00": "CS401 (KC-CSE) [Lecture]",
+      "11:00-12:00": "CS400 (CNM-CSE) [Lecture]",
+      "12:00-13:00": "CS401 (KC-CSE) [Lecture]",
+      "14:00-17:00": "CS449 (BNK-CSE) [Practical]"
+    },
+    "ECE_3rd_Sem": {
+      "09:00-10:00": "EC200 (AC-ECE) [Lecture]",
+      "10:00-11:00": "EC201 (LKB-ECE) [Lecture]",
+      "11:00-12:00": "EC200 (AC-ECE) [Lecture]",
+      "12:00-13:00": "EC201 (LKB-ECE) [Lecture]",
+      "14:00-17:00": "EC204 (LG-ECE) [Practical]"
+    },
+    "EEE_3rd_Sem": {
+      "09:00-10:00": "EE200 (ADR-EEE) [Lecture]",
+      "10:00-11:00": "EE201 (GG-EEE) [Lecture]",
+      "11:00-12:00": "EE200 (ADR-EEE) [Lecture]",
+      "12:00-13:00": "EE201 (GG-EEE) [Lecture]",
+      "14:00-17:00": "EE204 (SP-EEE) [Practical]"
+    },
+    "MCE_3rd_Sem": {
+      "09:00-10:00": "ME205 (DDB-MCE) [Lecture]",
+      "10:00-11:00": "MA200 (VKT-MCE) [Lecture]",
+      "11:00-12:00": "ME200 (AG-MCE) [Lecture]",
+      "12:00-13:00": "MA200 (VKT-MCE) [Lecture]",
+      "14:00-17:00": "ME205 (DDB-MCE) [Practical]"
+    }
+  },
+  "Tuesday": {
+    "1st_Year_Sec_A": {
+      "09:00-10:00": "MA100 (GSK-APS) [Lecture]",
+      "10:00-11:00": "PH100 (SRP-APS) [Lecture]",
+      "11:00-12:00": "EE100 (SRR-EEE) [Lecture]",
+      "12:00-13:00": "PH100 (SRP-APS) [Lecture]",
+      "14:00-17:00": "ME101 (MPB-MCE) [Practical]"
+    },
+    "CSE_3rd_Sem": {
+      "09:00-10:00": "CS200 (VNK-CSE) [Lecture]",
+      "10:00-11:00": "CS202 (SRD-CSE) [Lecture]",
+      "11:00-12:00": "CS201 (LG-ECE) [Lecture]",
+      "12:00-13:00": "CS203 (MS-CSE) [Lecture]",
+      "14:00-17:00": "CS205 (AC-ECE) [Practical]"
+    },
+    "ECE_5th_Sem": {
+      "09:00-10:00": "EC300 (NKYB-ECE) [Lecture]",
+      "10:00-11:00": "EC301 (SP-ECE) [Lecture]",
+      "11:00-12:00": "EC302 (PGR-ECE) [Lecture]",
+      "12:00-13:00": "EC301 (SP-ECE) [Lecture]",
+      "14:00-17:00": "EC305 (PGR-ECE) [Practical]"
+    }
+  },
+  "Wednesday": {
+    "1st_Year_Sec_A": {
+      "09:00-10:00": "EE100 (SRR-EEE) [Lecture]",
+      "10:00-11:00": "ME100 (AG-MCE) [Lecture]",
+      "11:00-12:00": "CS100 (VT-CSE) [Lecture]",
+      "12:00-13:00": "ME100 (AG-MCE) [Lecture]",
+      "14:00-17:00": "EE101 (AMS-EEE) [Practical]"
+    },
+    "CSE_5th_Sem": {
+      "09:00-10:00": "CS300 (SRD-CSE) [Lecture]",
+      "10:00-11:00": "CS303 (CNM-CSE) [Lecture]",
+      "11:00-12:00": "CS300 (SRD-CSE) [Lecture]",
+      "12:00-13:00": "CS303 (CNM-CSE) [Lecture]",
+      "14:00-15:00": "CS505 (BNK-CSE) [Lecture]",
+      "15:00-16:00": "CS505 (BNK-CSE) [Lecture]"
+    },
+    "EEE_5th_Sem": {
+      "09:00-10:00": "EE302 (SM-EEE) [Lecture]",
+      "10:00-11:00": "EE303 (GG-EEE) [Lecture]",
+      "11:00-12:00": "EE302 (SM-EEE) [Lecture]",
+      "12:00-13:00": "EE303 (GG-EEE) [Lecture]",
+      "14:00-17:00": "EE306 (SD-EEE) [Practical]"
+    }
+  },
+  "Thursday": {
+    "1st_Year_Sec_A": {
+      "09:00-10:00": "ME100 (AG-MCE) [Lecture]",
+      "10:00-11:00": "CS100 (VT-CSE) [Lecture]",
+      "11:00-12:00": "CS100 (VT-CSE) [Lecture]",
+      "14:00-17:00": "HU100 (UKT-HSS) [Practical]"
+    },
+    "CSE_5th_Sem": {
+      "09:00-10:00": "CS505 (BNK-CSE) [Lecture]",
+      "10:00-11:00": "HU350 (GS-HSS) [Lecture]"
+    },
+    "EEE_5th_Sem": {
+      "09:00-10:00": "EE303 (GG-EEE) [Lecture]",
+      "10:00-11:00": "EE552 (MTT-EEE) [Lecture]",
+      "11:00-12:00": "EE553 (AWS-EEE) [Lecture]",
+      "12:00-13:00": "EE552 (MTT-EEE) [Lecture]",
+      "14:00-17:00": "EE552 (MTT-EEE) [Lecture]"
+    }
+  },
+  "Friday": {
+    "1st_Year_Sec_A": {
+      "09:00-10:00": "CS101 (AD-CSE) [Practical]"
+    },
+    "1st_Year_Sec_B": {
+      "09:00-10:00": "CS100 (VT-CSE) [Lecture]",
+      "10:00-11:00": "CS100 (VT-CSE) [Lecture]",
+      "14:00-17:00": "CS101 (MJP-CSE) [Practical]"
+    },
+    "EEE_7th_Sem": {
+      "09:00-10:00": "HS400 (SK-HSS) [Lecture]",
+      "10:00-11:00": "EE515 (MTT-EEE) [Lecture]",
+      "11:00-12:00": "HS400 (SK-HSS) [Lecture]"
+    }
+  }
+}
